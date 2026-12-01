@@ -10,6 +10,7 @@ function locationSC(loc) {
     machida: "町田",
     osaka: "大阪",
     odaiba: "お台場",
+    saitama: "埼玉",
     shinjuku: "新宿",
     tokyo: "東京",
     yokohama: "横浜",
